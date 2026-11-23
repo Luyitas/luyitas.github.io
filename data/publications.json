@@ -46,6 +46,49 @@
     "show": true
   },
   {
+    "id": "EBench",
+    "title": "EBench: Elemental Diagnosis of Generalist Mobile Manipulation Policies",
+    "authors": [
+      {"name": "Ning Gao"},
+      {"name": "Jinliang Zheng"},
+      {"name": "Xing Gao"},
+      {"name": "Haoxiang Ma"},
+      {"name": "Hanqing Wang"},
+      {"name": "Yukai Wang"},
+      {"name": "Jiantong Chen"},
+      {"name": "Zanxin Chen"},
+      {"name": "Shujie Zhang"},
+      {"name": "Mingda Jia", "isHighlight": true},
+      {"name": "Jian Mao"},
+      {"name": "Xuekun Jiang"},
+      {"name": "Zihou Zhu"},
+      {"name": "Xinyu Li"},
+      {"name": "Shuai Wang"},
+      {"name": "Hao Li"},
+      {"name": "Wenzhe Cai"},
+      {"name": "Yuqiang Yang"},
+      {"name": "Xudong Xu"},
+      {"name": "Zhaoyang Lyu"},
+      {"name": "Yao Mu"},
+      {"name": "Tai Wang"},
+      {"name": "Jiangmiao Pang"},
+      {"name": "Jia Zeng"},
+      {"name": "Weinan Zhang"},
+      {"name": "Chunhua Shen"}
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "arxiv",
+    "image": "images/ebench.png",
+    "links": {
+      "paper": "https://arxiv.org/abs/2606.18239",
+      "project": "https://sage-physicalai.github.io/EBench-home/",
+      "code": "https://github.com/Sage-PhysicalAI/EBench"
+    },
+    "description": "- We introduce a simulation benchmark that profiles the capabilities and generalization of mobile manipulation policies across 26 tasks.",
+    "year": 2026,
+    "show": true
+  },
+  {
     "id": "RoboVIP",
     "title": "RoboVIP: Multi-View Video Generation with Visual Identity Prompting Augments Robot Manipulation",
     "authors": [
